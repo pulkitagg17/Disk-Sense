@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disksense"
+version = "0.1.0"
+description = "A small Windows disk usage scanner for finding large files and folders."
+readme = { text = "DiskSense scans a folder and summarizes the largest files and folders.", content-type = "text/markdown" }
+requires-python = ">=3.12"
+authors = [
+    { name = "DiskSense" }
+]
+
+[project.scripts]
+disksense = "disksense.main:main"
+
+[tool.setuptools.packages.find]
+include = ["disksense*"]
